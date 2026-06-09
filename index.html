@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>啱啱好</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="啱啱好">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/misans@4.1.0/lib/Latin/MiSansLatin-Medium.min.css">
+<link rel="stylesheet" crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/misans@4.1.0/lib/Latin/MiSansLatin-Semibold.min.css">
+<link rel="stylesheet" href="css/app.css">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "YOUR_TOKEN"}'></script>
+</head>
+<body>
+<main class="app">
+
+  <section id="page-mtr" class="page active">
+    <header class="page-head">
+      <span class="eyebrow">港鐵 · MTR</span>
+      <h1>下一班列車</h1>
+    </header>
+    <div id="mtr-list" class="cards"></div>
+    <button class="btn-add" data-add="mtr">＋ 新增線路</button>
+  </section>
+
+  <section id="page-bus" class="page">
+    <header class="page-head">
+      <span class="eyebrow">九巴 · KMB / LWB</span>
+      <h1>巴士到站</h1>
+    </header>
+    <div id="bus-list" class="cards"></div>
+    <button class="btn-add" data-add="bus">＋ 新增巴士</button>
+  </section>
+
+  <section id="page-light" class="page">
+    <header class="page-head">
+      <span class="eyebrow">紅綠燈 · Signal</span>
+      <h1>路口倒數</h1>
+    </header>
+    <div id="light-list" class="cards"></div>
+    <button class="btn-add" data-add="light">＋ 新增紅綠燈</button>
+  </section>
+
+  <div id="modal-root"></div>
+
+</main>
+
+<div id="install-bar" class="install-bar">
+  <span class="install-txt">安裝到主畫面，像 App 一樣開啟</span>
+  <button id="install-btn" class="install-btn">安裝</button>
+  <button id="install-x" class="install-x">✕</button>
+</div>
+
+<nav class="tabbar">
+  <button class="tab active" data-tab="mtr"><span class="ti">🚇</span>地鐵</button>
+  <button class="tab" data-tab="bus"><span class="ti">🚌</span>巴士</button>
+  <button class="tab" data-tab="light"><span class="ti">🚦</span>紅綠燈</button>
+</nav>
+
+<script src="data/mtr-stations.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/mtr.js"></script>
+<script src="js/bus.js"></script>
+<script src="js/light.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
